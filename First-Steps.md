@@ -1,9 +1,9 @@
-# 1. Downloading the Selfbot
+# Downloading the Selfbot
 - Download the Installer from the Website at https://oasissb.tk
 - Run the Installer
 - Run the Selfbot
 
-# 2. Logging in 
+# Logging in 
 - Fill in your Username and Password
 - Press Enter
 - Click on Add Account to add a Discord Account
@@ -12,6 +12,6 @@
 - If the token is valid, a new Account should be shown
 - Select that Account
 
-# 3. Customizing
+# Customizing
 - The Selfbot is now working!
 - To customize it, just press on the settings symbol in the bottom left corner
