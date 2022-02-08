@@ -7,3 +7,5 @@
 ### [Custom Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands)
 - [Text Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands#text-commands)
 - [Custom Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands#custom-commands)
+
+<div></div>
