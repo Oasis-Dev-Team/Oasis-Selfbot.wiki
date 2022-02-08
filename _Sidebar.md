@@ -1,5 +1,7 @@
-***
+
 - [Home](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki)
+
+***
 
 - [First Steps](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/First-Steps)
     - [Downloading the Selfbot](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/First-Steps#downloading-the-selfbot)
@@ -11,5 +13,3 @@
 - [Custom Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands)
     - [Text Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands#text-commands)
     - [Custom Commands](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/Custom-Commands#custom-commands)
-
-***
