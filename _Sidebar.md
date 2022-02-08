@@ -1,3 +1,5 @@
+<div></div>
+
 ### [Home](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki)
 ### [First Steps](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/First-Steps)
 - [Downloading the Selfbot](https://github.com/Oasis-Dev-Team/Oasis-Selfbot/wiki/First-Steps#downloading-the-selfbot)
